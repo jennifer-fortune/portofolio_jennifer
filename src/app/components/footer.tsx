@@ -8,9 +8,9 @@ const quickLinks = [
 ]
 
 const socialLinks =[
-    {href: "#", label:"github"},
-    {href: "#", label:"linkedin"},
-    {href: "#", label:"instagram"},
+    {href: "https://github.com/jennifer-fortune", label:"github"},
+    {href: "https://www.linkedin.com/in/jennifer-fortune-filemon-644108344/", label:"linkedin"},
+    {href: "https://www.instagram.com/jnniferfortune/", label:"instagram"},
 ]
 
 export default function footer(){
